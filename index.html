@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SATTA BAZAAR ONLINE</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap');
+
+  body {
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    background: linear-gradient(135deg, #000000, #1a1a1a);
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* Logo */
+  .logo {
+    width: 150px;
+    height: auto;
+    margin-bottom: 20px;
+    animation: fadeIn 2s ease-in-out;
+  }
+
+  /* Heading */
+  h1 {
+    font-size: 3rem;
+    color: gold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    animation: fadeInUp 1.5s ease-in-out;
+  }
+
+  /* Tagline */
+  p {
+    font-size: 1.2rem;
+    color: #ddd;
+    margin-top: 10px;
+    animation: fadeInUp 2s ease-in-out;
+  }
+
+  /* Button */
+  .btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 50px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: black;
+    background: gold;
+    border-radius: 50px;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    animation: fadeInUp 2.5s ease-in-out;
+  }
+
+  .btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255,255,255,0.4);
+    transform: skewX(-25deg);
+  }
+
+  .btn:hover::before {
+    animation: shine 0.75s forwards;
+  }
+
+  .btn:hover {
+    box-shadow: 0 0 20px gold;
+  }
+
+  /* Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes shine {
+    100% { left: 200%; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- Logo -->
+  <img src="https://i.postimg.cc/Kk8fPS6r/file-000000000fb461fb897f1ffc493afda5-2.png" alt="Logo" class="logo">
+
+  <!-- Heading -->
+  <h1>Satta Bazaar Online</h1>
+  <p>Trusted & Stylish Online Satta Platform</p>
+
+  <!-- Button with Link -->
+  <a href="https://www.sattaonlineresult.live/" target="_blank" class="btn">Join Now</a>
+
+</body>
+</html>
